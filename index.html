@@ -4,7 +4,22 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>AlignX Partners — Fractional CCO & Regulatory Compliance Advisory</title>
+<meta name="description" content="Fractional CCO and regulatory compliance advisory for crypto asset service providers across Turkey, MENA, and the EU. SPK, MASAK, MiCA, and DeFi risk — one advisory roof.">
+<link rel="canonical" href="https://alignxpartners.com/">
+<meta name="theme-color" content="#0F2240">
+
+<!-- Open Graph / social preview -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AlignX Partners">
+<meta property="og:title" content="AlignX Partners — Fractional CCO & Regulatory Compliance Advisory">
+<meta property="og:description" content="Expert-led compliance governance for crypto asset service providers across Turkey, MENA, and the EU — without the cost of a full-time hire.">
+<meta property="og:url" content="https://alignxpartners.com/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AlignX Partners — Fractional CCO & Regulatory Compliance Advisory">
+<meta name="twitter:description" content="Expert-led compliance governance for crypto asset service providers across Turkey, MENA, and the EU — without the cost of a full-time hire.">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
 <style>
   :root {
@@ -664,7 +679,7 @@
 
 <!-- NAV -->
 <nav id="navbar">
-  <a href="#" class="nav-logo">Align<span>X</span> Partners</a>
+  <a href="/" class="nav-logo">Align<span>X</span> Partners</a>
   <ul class="nav-links">
     <li><a href="#problem">Problem</a></li>
     <li><a href="#services">Services</a></li>
@@ -907,28 +922,30 @@
   <h2 class="section-h2">Ready to Build a Compliant Foundation?</h2>
   <p class="section-sub">We work with a limited number of clients to ensure quality. Reach out to check availability.</p>
   <div class="contact-layout">
-    <form class="contact-form" onsubmit="handleSubmit(event)">
+    <form class="contact-form" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thank-you">
+      <input type="hidden" name="form-name" value="contact">
+      <p style="display:none"><label>Don't fill this out if you're human: <input name="bot-field"></label></p>
       <div class="form-row">
         <div class="form-field">
-          <label>First Name</label>
-          <input type="text" placeholder="Ahmet">
+          <label for="firstName">First Name</label>
+          <input id="firstName" name="firstName" type="text" autocomplete="given-name" placeholder="Ahmet" required>
         </div>
         <div class="form-field">
-          <label>Last Name</label>
-          <input type="text" placeholder="Yılmaz">
+          <label for="lastName">Last Name</label>
+          <input id="lastName" name="lastName" type="text" autocomplete="family-name" placeholder="Yılmaz" required>
         </div>
       </div>
       <div class="form-field">
-        <label>Work Email</label>
-        <input type="email" placeholder="you@company.com">
+        <label for="email">Work Email</label>
+        <input id="email" name="email" type="email" autocomplete="email" placeholder="you@company.com" required>
       </div>
       <div class="form-field">
-        <label>Company</label>
-        <input type="text" placeholder="Your CASP / Exchange name">
+        <label for="company">Company</label>
+        <input id="company" name="company" type="text" autocomplete="organization" placeholder="Your CASP / Exchange name">
       </div>
       <div class="form-field">
-        <label>Package of Interest</label>
-        <select>
+        <label for="package">Package of Interest</label>
+        <select id="package" name="package">
           <option value="">Select a package...</option>
           <option>Package A — Regulatory Gap Assessment</option>
           <option>Package B — Fractional CCO Retainer</option>
@@ -942,8 +959,8 @@
         </select>
       </div>
       <div class="form-field">
-        <label>Message</label>
-        <textarea rows="4" placeholder="Brief description of your compliance situation..."></textarea>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" placeholder="Brief description of your compliance situation..."></textarea>
       </div>
       <button type="submit" class="btn-submit">Send Message →</button>
     </form>
@@ -951,7 +968,7 @@
       <div class="booking-card">
         <div class="booking-title">Prefer to talk first?</div>
         <div class="booking-sub">Schedule a 45-minute discovery call. No commitment — just a conversation about where you stand and what you need.</div>
-        <a href="#" class="btn-calendly">📅 Schedule a Discovery Call</a>
+        <a href="mailto:info@alignxpartners.com?subject=Discovery%20Call%20Request" class="btn-calendly">📅 Schedule a Discovery Call</a>
       </div>
       <div class="contact-details">
         <div class="contact-row">
@@ -964,11 +981,11 @@
         </div>
         <div class="contact-row">
           <div class="c-icon">🌐</div>
-          <a href="#">alignxpartners.com</a>
+          <a href="https://alignxpartners.com">alignxpartners.com</a>
         </div>
         <div class="contact-row">
           <div class="c-icon">in</div>
-          <a href="#">LinkedIn — AlignX Partners</a>
+          <a href="https://www.linkedin.com/in/ebruozpolat" target="_blank" rel="noopener noreferrer">LinkedIn — AlignX Partners</a>
         </div>
       </div>
       <div style="font-size:.76rem;color:rgba(255,255,255,.3);line-height:1.6;">
@@ -980,12 +997,12 @@
 
 <!-- FOOTER -->
 <footer>
-  <a href="#" class="footer-logo">Align<span>X</span> Partners</a>
-  <span class="footer-copy">© 2025 AlignX Partners. All rights reserved.</span>
+  <a href="/" class="footer-logo">Align<span>X</span> Partners</a>
+  <span class="footer-copy">© 2026 AlignX Partners. All rights reserved.</span>
   <div class="footer-links">
-    <a href="#">Privacy</a>
-    <a href="#">Terms</a>
-    <a href="#">LinkedIn</a>
+    <a href="/privacy">Privacy</a>
+    <a href="/terms">Terms</a>
+    <a href="https://www.linkedin.com/in/ebruozpolat" target="_blank" rel="noopener noreferrer">LinkedIn</a>
   </div>
 </footer>
 
@@ -1007,15 +1024,6 @@
   }, { threshold: 0.12 });
 
   document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
-
-  // Form submit
-  function handleSubmit(e) {
-    e.preventDefault();
-    const btn = e.target.querySelector('.btn-submit');
-    btn.textContent = '✓ Message Sent';
-    btn.style.background = '#16A34A';
-    btn.disabled = true;
-  }
 </script>
 </body>
 </html>
