@@ -1,7 +1,8 @@
 :root { --navy: #0F2240; --blue: #1B5FCF; --muted: #64748B; --border: #D1DCF0; --off: #F8FAFD; --text: #1A2B45; }
 body { font-family: 'Sora', sans-serif; color: var(--navy); margin: 0; line-height: 1.7; background: var(--off); }
 header { background: #fff; border-bottom: 1px solid var(--border); padding: 1rem 5vw; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .75rem; }
-header a.logo { font-family: 'DM Serif Display', serif; font-size: 1.2rem; color: var(--navy); text-decoration: none; }
+header a.logo { display: inline-flex; align-items: center; gap: .5rem; font-family: 'DM Serif Display', serif; font-size: 1.2rem; color: var(--navy); text-decoration: none; }
+header a.logo img { width: 28px; height: 28px; display: block; }
 header a.logo span { color: var(--blue); }
 header nav { display: flex; gap: 1.25rem; flex-wrap: wrap; }
 header nav a { font-size: .78rem; font-weight: 500; color: var(--muted); text-decoration: none; }
